@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  // Vercel's image optimizer returns 402 OPTIMIZED_IMAGE_REQUEST_PAYMENT_REQUIRED
+  // on this project, so serve the original files from public/ as-is.
+  images: { unoptimized: true },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
