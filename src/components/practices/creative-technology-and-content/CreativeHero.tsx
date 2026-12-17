@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const BRIEF_STUDIO = "mailto:we@neukleos.com?subject=Brief%20the%20studio";
-const STUDIO_WORK = "/#work-so-far";
+const BRIEF_STUDIO = "/contact";
+const STUDIO_WORK = "/work";
 
 const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
@@ -59,12 +59,12 @@ export default function CreativeHero() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
-            <a
+            <Link
               href={BRIEF_STUDIO}
               className={`rounded-lg bg-[#F5F5F7] px-[22px] py-[14px] text-[16px] font-medium leading-5 text-black transition hover:bg-neutral-200 ${focusRing}`}
             >
               Brief the studio
-            </a>
+            </Link>
             <Link
               href={STUDIO_WORK}
               className={`rounded-lg border border-[#FFFFFF59] px-[21px] py-[13px] text-[16px] font-medium leading-5 text-[#F5F5F7] transition hover:bg-white/10 ${focusRing}`}

@@ -54,7 +54,7 @@ function CreativeMosaic() {
             return (
               <li key={tile.src} className={active ? "relative z-10" : ""}>
                 <div
-                  className={`relative aspect-[106/72] overflow-hidden rounded-md bg-[#1A1A1E] ${
+                  className={`relative aspect-[106/72] overflow-hidden rounded-[20px] bg-[#1A1A1E] ${
                     active
                       ? "outline-2 outline outline-offset-2 outline-white"
                       : ""
@@ -254,7 +254,7 @@ function IndexRow({ article }: { article: RowArticle }) {
         </span>
         <span className="flex shrink-0 items-center justify-between gap-6 sm:justify-end">
           <span className="text-[12px] text-[#7A7A80]">{article.readTime}</span>
-          <span className="relative h-[48px] w-[84px] shrink-0 overflow-hidden rounded-md border border-white/[0.08] bg-[#141416]">
+          <span className="relative h-[48px] w-[84px] shrink-0 overflow-hidden rounded-[20px] border border-white/[0.08] bg-[#141416]">
             <Image
               src={article.thumb}
               alt=""

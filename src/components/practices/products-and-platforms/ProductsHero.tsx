@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const TALK_TO_US = "mailto:we@neukleos.com?subject=Products%20and%20platforms";
+const TALK_TO_US = "/contact";
 const WOOSH_PROOF = "/products/woosh";
 
 const focusRing =
@@ -60,12 +60,12 @@ export default function ProductsHero() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
-            <a
+            <Link
               href={TALK_TO_US}
               className={`rounded-lg bg-[#F5F5F7] px-[22px] py-[14px] text-[16px] font-medium leading-5 text-black transition hover:bg-neutral-200 ${focusRing}`}
             >
               Talk to us
-            </a>
+            </Link>
             <Link
               href={WOOSH_PROOF}
               className={`rounded-lg border border-[#FFFFFF59] px-[21px] py-[13px] text-[16px] font-medium leading-5 text-[#F5F5F7] transition hover:bg-white/10 ${focusRing}`}

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useContactHref } from "./useContactHref";
 import { AUDIT_HREF, INDUSTRIES, PRACTICES, WHAT_WE_DO_HREF } from "./practices";
 
 type WhatWeDoMenuProps = {
@@ -23,6 +24,7 @@ const eyebrow = "text-[14px] font-normal leading-5 text-[#6E6F77]";
  */
 export default function WhatWeDoMenu({ onNavigate, focusOnOpen }: WhatWeDoMenuProps) {
   const pathname = usePathname();
+  const auditHref = useContactHref(AUDIT_HREF);
   const [activeId, setActiveId] = useState(
     () => PRACTICES.find((practice) => pathname === practice.primaryLink.href)?.id ?? PRACTICES[0].id,
   );
@@ -183,7 +185,7 @@ export default function WhatWeDoMenu({ onNavigate, focusOnOpen }: WhatWeDoMenuPr
           worth making first.
         </p>
         <Link
-          href={AUDIT_HREF}
+          href={auditHref}
           onClick={onNavigate}
           className={`shrink-0 rounded-lg bg-[#F5F5F7] px-[18px] py-[11px] text-[15px] font-medium leading-5 text-black transition hover:bg-neutral-200 ${focusRing}`}
         >

@@ -50,13 +50,13 @@ export default function CtaBannerSection() {
         <div className="mt-10 flex flex-wrap items-center justify-center gap-2.5">
           <Link
             href={CONTACT_HREF}
-            className={`rounded-[6px] border border-white bg-white px-7 py-3.5 text-[15px] font-medium text-[#050505] transition hover:bg-neutral-200 ${focusRing}`}
+            className={`rounded-lg border border-white bg-white px-7 py-3.5 text-[15px] font-medium text-[#050505] transition hover:bg-neutral-200 ${focusRing}`}
           >
             Talk to us
           </Link>
           <a
             href={`mailto:${EMAIL}`}
-            className={`rounded-[6px] border border-white/15 bg-[#0B0B0B]/90 px-7 py-3.5 text-[15px] font-normal text-white transition hover:border-white/40 hover:bg-black ${focusRing}`}
+            className={`rounded-lg border border-white/15 bg-[#0B0B0B]/90 px-7 py-3.5 text-[15px] font-normal text-white transition hover:border-white/40 hover:bg-black ${focusRing}`}
           >
             {EMAIL}
           </a>

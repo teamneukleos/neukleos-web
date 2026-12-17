@@ -78,7 +78,7 @@ function SpecRows({ rows, approval }: { rows: readonly (readonly [string, string
 function SearchMockup() {
   return (
     <div className="min-w-0 rounded-2xl border border-white/[0.08] bg-[#0B0B0D] p-5 sm:p-7">
-      <div className="flex min-w-0 items-center justify-between gap-3 rounded-lg border border-white/[0.08] bg-[#141416] px-4 py-3">
+      <div className="flex min-w-0 items-center justify-between gap-3 rounded-3xl border border-white/[0.08] bg-[#141416] px-4 py-3">
         <div className="flex min-w-0 items-center gap-2.5 text-[12px] text-white/90">
           <svg
             aria-hidden="true"
@@ -98,7 +98,7 @@ function SearchMockup() {
         {["Lagos and Abuja", "Has sold skincare", "Under ₦100k a video"].map((filter) => (
           <span
             key={filter}
-            className="rounded-md border border-white/[0.08] bg-[#18181B] px-3 py-1.5 font-normal text-white/85"
+            className="rounded-[20px] border border-white/[0.08] bg-[#18181B] px-3 py-1.5 font-normal text-white/85"
           >
             {filter}
           </span>
@@ -177,11 +177,11 @@ function ApprovalMockup() {
             <p className="text-[13px] leading-4 text-[#9A9BA3]">Up next</p>
             <div className="flex items-center gap-2">
               {upNextCreators.map((creator) => (
-                <div key={creator.src} className="relative h-[84px] w-14 shrink-0 overflow-hidden rounded-lg bg-[#18181B]">
+                <div key={creator.src} className="relative h-[84px] w-14 shrink-0 overflow-hidden rounded-3xl bg-[#18181B]">
                   <Image src={creator.src} alt={creator.alt} fill sizes="56px" className="object-cover" />
                 </div>
               ))}
-              <span className="flex h-[84px] w-14 shrink-0 items-center justify-center rounded-lg bg-[#1C1C21] text-[15px] text-[#9A9BA3]">+182</span>
+              <span className="flex h-[84px] w-14 shrink-0 items-center justify-center rounded-3xl bg-[#1C1C21] text-[15px] text-[#9A9BA3]">+182</span>
             </div>
           </div>
         </div>

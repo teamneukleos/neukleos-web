@@ -48,7 +48,7 @@ export default function HaierCaseStudySection() {
             </h2>
             <Link
               href={CASE_STUDY_HREF}
-              className="mt-6 inline-flex items-center justify-center rounded-[6px] bg-white px-5 py-3 text-[13.5px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200"
+              className="mt-6 inline-flex items-center justify-center rounded-lg bg-white px-5 py-3 text-[13.5px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200"
             >
               Read the story
             </Link>

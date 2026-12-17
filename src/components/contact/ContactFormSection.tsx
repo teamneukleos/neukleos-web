@@ -95,7 +95,7 @@ export default function ContactFormSection() {
         </div>
         <fieldset className="flex flex-col gap-3">
           <legend className={labelClass}>What do you want to change?</legend>
-          <div className="overflow-hidden rounded-lg border border-[#2A2A30]">
+          <div className="overflow-hidden rounded-3xl border border-[#2A2A30]">
             {interests.map((interest, index) => {
               const checked = selectedInterests.includes(interest);
               return (

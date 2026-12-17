@@ -47,7 +47,7 @@ export default function CreatorEarningsSection() {
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-5">
-            <Link href="mailto:we@neukleos.com" className="rounded-[6px] bg-white px-5 py-3 text-[13px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200">
+            <Link href="mailto:we@neukleos.com" className="rounded-lg bg-white px-5 py-3 text-[13px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200">
               Join as a creator
             </Link>
             <Link href="#payouts" className="text-[12.5px] font-normal text-white underline underline-offset-4 decoration-white/60 transition hover:text-neutral-300">

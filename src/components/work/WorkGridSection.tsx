@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CASE_STUDIES, CASE_STUDY_SLUGS } from "@/data/caseStudies";
 import { type WorkCategory } from "./WorkHeaderAndTabs";
 
-const auditEmail = "mailto:we@neukleos.com?subject=Book%20a%20free%20audit";
+const auditEmail = "/contact";
 
 const caseStudies = CASE_STUDY_SLUGS.filter((slug) => slug !== "union-bank").map(
   (slug) => CASE_STUDIES[slug],
@@ -73,12 +73,12 @@ export default function WorkGridSection({ activeCategory }: { activeCategory: Wo
             <span className="block">could be yours</span>
           </h3>
         </div>
-        <a
+        <Link
           href={auditEmail}
-          className="mt-8 inline-flex self-start rounded-[6px] bg-white px-5 py-3 text-[13px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200"
+          className="mt-8 inline-flex self-start rounded-lg bg-white px-5 py-3 text-[13px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200"
         >
           Book a free audit
-        </a>
+        </Link>
       </article>
     </section>
   );

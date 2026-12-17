@@ -7,18 +7,19 @@ import { ChevronDown } from "./navigation/ChevronDown";
 import WhatWeDoAccordion from "./navigation/WhatWeDoAccordion";
 import WhatWeDoMenu from "./navigation/WhatWeDoMenu";
 import { AUDIT_HREF } from "./navigation/practices";
+import { useContactHref } from "./navigation/useContactHref";
 
 // Paper page names. Confirm before launch.
 // "What we do" is not listed: it opens the mega-menu instead of a page.
 const NAV_LINKS = [
   { label: "Work", href: "/work", hasMenu: false },
-  { label: "Products", href: "/products", hasMenu: true },
+  // No /products index page exists; Woosh is the only product page so far.
+  { label: "Products", href: "/products/woosh", hasMenu: true },
   { label: "Writing", href: "/writing", hasMenu: false },
   { label: "About", href: "/about", hasMenu: false },
 ];
 
 
-const TALK_TO_US_HREF = "/contact";
 const TRY_WOOSH_HREF = "/products/woosh";
 
 const HOVER_CLOSE_DELAY = 200;
@@ -30,6 +31,8 @@ export default function Navbar({
   activeLink?: string;
   solidBackground?: boolean;
 }) {
+  const TALK_TO_US_HREF = useContactHref();
+  const auditHref = useContactHref(AUDIT_HREF);
   // Only one panel is open at a time: the mobile drawer or the mega-menu.
   const [panel, setPanel] = useState<"drawer" | "mega" | null>(null);
   const [focusMenu, setFocusMenu] = useState(false);
@@ -272,7 +275,7 @@ export default function Navbar({
             </Link>
           </div>
           <Link
-            href={AUDIT_HREF}
+            href={auditHref}
             onClick={closeMenu}
             className="mt-4 flex h-12 items-center justify-center rounded-lg bg-white px-6 text-[15px] font-medium text-[#0A0A0A] md:hidden"
           >

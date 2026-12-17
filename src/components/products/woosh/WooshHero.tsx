@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const START_CAMPAIGN = "mailto:we@neukleos.com?subject=Start%20a%20Woosh%20campaign";
+const START_CAMPAIGN = "/contact";
 
 const creators = [
   {
@@ -80,12 +80,12 @@ export default function WooshHero() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3.5">
-            <a
+            <Link
               href={START_CAMPAIGN}
-              className={`rounded-[6px] bg-white px-5 py-3 text-[13px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200 ${focusRing}`}
+              className={`rounded-lg bg-white px-5 py-3 text-[13px] font-medium text-[#0A0A0A] transition hover:bg-neutral-200 ${focusRing}`}
             >
               Start a campaign
-            </a>
+            </Link>
             <Link href="#creator-earnings" className={`text-[12.5px] font-normal text-white underline underline-offset-4 decoration-white/60 transition hover:text-neutral-300 ${focusRing}`}>
               I&apos;m a creator
             </Link>

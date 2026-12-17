@@ -27,9 +27,10 @@
   --container-text: 560px;
   --container-page: 1200px;
   --spacing-gutter: 120px;
-  --radius-sm: 8px;
-  --radius-md: 20px;
-  --radius-lg: 24px;
+  /* Paper's radius tokens (sm 8px, md 20px, lg 24px) are not redefined here:
+     --radius-* names override Tailwind's rounded-sm/md/lg, which turned every
+     rounded-lg button into a 24px pill. Use rounded-lg (8px) for buttons,
+     rounded-[20px] and rounded-3xl (24px) for cards. */
   background: var(--color-ink);
   color: var(--color-white);
   color-scheme: dark;

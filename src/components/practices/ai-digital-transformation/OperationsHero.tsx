@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 
 const WAREHOUSE_IMAGE = "/images/operations/operations-hero.jpg";
-const AUDIT_EMAIL = "mailto:we@neukleos.com?subject=Book%20an%20audit";
-const WORK_ANCHOR = "/#work-so-far";
+const AUDIT_EMAIL = "/contact";
+const WORK_ANCHOR = "/work";
 
 const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
@@ -61,12 +61,12 @@ export default function OperationsHero() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
-            <a
+            <Link
               href={AUDIT_EMAIL}
               className={`rounded-lg bg-[#F5F5F7] px-[22px] py-[14px] text-[16px] font-medium leading-5 text-black transition hover:bg-neutral-200 ${focusRing}`}
             >
               Book an audit
-            </a>
+            </Link>
             <Link
               href={WORK_ANCHOR}
               className={`rounded-lg border border-[#FFFFFF59] px-[21px] py-[13px] text-[16px] font-medium leading-5 text-[#F5F5F7] transition hover:bg-white/10 ${focusRing}`}

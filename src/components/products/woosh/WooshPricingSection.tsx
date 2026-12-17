@@ -56,7 +56,7 @@ export default function WooshPricingSection() {
                   {tier.features.map((feature) => <li key={feature}>{feature}</li>)}
                 </ul>
               </div>
-              <Link href={tier.href} className={`block w-full rounded-[6px] py-3 text-center text-[13px] transition ${tier.featured ? "bg-white font-medium text-[#0A0A0A] hover:bg-neutral-200" : "border border-white/20 bg-transparent font-normal text-white hover:bg-white/10"}`}>
+              <Link href={tier.href} className={`block w-full rounded-lg py-3 text-center text-[13px] transition ${tier.featured ? "bg-white font-medium text-[#0A0A0A] hover:bg-neutral-200" : "border border-white/20 bg-transparent font-normal text-white hover:bg-white/10"}`}>
                 {tier.action}
               </Link>
             </article>
